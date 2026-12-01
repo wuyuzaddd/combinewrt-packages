@@ -485,19 +485,24 @@ jobs:
           pointer="${LIVE_URL}$(echo "$FEED_PATH" | sed -E 's#/[0-9a-f]{40}$##')/packages.adb"
           echo "pointer: $pointer"
           echo "frozen:  $frozen"
-          fetch() {
-            local url="$1" out="$2"
-            for attempt in 1 2 3 4 5 6 7 8 9 10; do
-              if curl -fsS --max-time 30 -o "$out" "$url"; then return 0; fi
-              echo "attempt $attempt: $url not served yet; retrying" >&2
-              sleep 10
+          # GitHub Pages propagates files independently, so the mutable pointer
+          # can appear before the frozen directory (or vice versa). Retry the
+          # whole fetch-and-compare cycle: a 404 is not the only transient state.
+          fetch_pair() {
+            local attempt
+            for attempt in $(seq 1 20); do
+              if curl -fsS --max-time 30 -o pointer.adb "$pointer" \
+                && curl -fsS --max-time 30 -o frozen.adb "$frozen" \
+                && [ "$(sha256sum pointer.adb | cut -d' ' -f1)" = "$(sha256sum frozen.adb | cut -d' ' -f1)" ]; then
+                return 0
+              fi
+              echo "attempt $attempt: pointer/frozen not in sync yet; retrying" >&2
+              sleep 15
             done
             return 1
           }
-          fetch "$pointer" pointer.adb
-          fetch "$frozen" frozen.adb
+          fetch_pair
           sha256sum pointer.adb frozen.adb
-          [ "$(sha256sum pointer.adb | cut -d' ' -f1)" = "$(sha256sum frozen.adb | cut -d' ' -f1)" ]
           # Verify the served index with the same public key the image installs.
           curl -fsS --retry 3 -o /tmp/apk-tools-static.apk \
             https://dl-cdn.alpinelinux.org/alpine/v3.23/main/x86_64/apk-tools-static-3.0.9-r0.apk
