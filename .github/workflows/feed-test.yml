@@ -1,6 +1,6 @@
 name: feed-client-test
 
-# Real apk 3.0.9 client test against a throwaway-signed copy of a build
+# Real apk 3.0.15 client test against a throwaway-signed copy of a build
 # artifact: installs every package the artifact carries in a throwaway
 # ImmortalWrt 25.12.2 rootfs, then proves a tampered index, a rogue-signed
 # index and a tampered apk are all rejected. Uses no production signing key.
@@ -61,11 +61,11 @@ jobs:
 
       - run: npm ci
 
-      - name: Download apk-tools 3.0.9
+      - name: Download apk-tools 3.0.15
         run: |
           set -euo pipefail
           curl -fsSL --retry 3 -o "$RUNNER_TEMP/apk-tools.apk" \
-            https://dl-cdn.alpinelinux.org/alpine/v3.23/main/x86_64/apk-tools-static-3.0.9-r0.apk
+            https://dl-cdn.alpinelinux.org/alpine/v3.23/main/x86_64/apk-tools-static-3.0.15-r0.apk
           mkdir -p "$RUNNER_TEMP/apkstatic"
           tar -xzf "$RUNNER_TEMP/apk-tools.apk" -C "$RUNNER_TEMP/apkstatic" --ignore-zeros
           "$RUNNER_TEMP/apkstatic/sbin/apk.static" --version
