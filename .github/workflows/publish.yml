@@ -224,11 +224,11 @@ jobs:
           fi
           npm run generate -- "${args[@]}"
 
-      - name: Install apk-tools 3.0.9
+      - name: Install apk-tools 3.0.15
         run: |
           set -euo pipefail
           curl -fsSL --retry 3 -o /tmp/apk-tools-static.apk \
-            https://dl-cdn.alpinelinux.org/alpine/v3.23/main/x86_64/apk-tools-static-3.0.9-r0.apk
+            https://dl-cdn.alpinelinux.org/alpine/v3.23/main/x86_64/apk-tools-static-3.0.15-r0.apk
           rm -rf /tmp/apk-tools
           mkdir -p /tmp/apk-tools
           tar -xzf /tmp/apk-tools-static.apk --ignore-zeros -C /tmp/apk-tools
@@ -505,7 +505,7 @@ jobs:
           sha256sum pointer.adb frozen.adb
           # Verify the served index with the same public key the image installs.
           curl -fsS --retry 3 -o /tmp/apk-tools-static.apk \
-            https://dl-cdn.alpinelinux.org/alpine/v3.23/main/x86_64/apk-tools-static-3.0.9-r0.apk
+            https://dl-cdn.alpinelinux.org/alpine/v3.23/main/x86_64/apk-tools-static-3.0.15-r0.apk
           rm -rf /tmp/apk-tools && mkdir -p /tmp/apk-tools
           tar -xzf /tmp/apk-tools-static.apk --ignore-zeros -C /tmp/apk-tools
           key_dir="$RUNNER_TEMP/live-keys"
