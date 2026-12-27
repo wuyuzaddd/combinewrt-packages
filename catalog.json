@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-27T07:10:12.841Z",
+  "generatedAt": "2026-12-27T19:10:47.589Z",
   "baseVersion": "25.12.2",
   "arch": "x86_64",
-  "buildRunId": 52073029924,
+  "buildRunId": 52157328876,
   "feedUrl": "https://wuyuzaddd.github.io/combinewrt-packages/x86_64/packages.adb",
   "packages": [
     {
@@ -11,7 +11,7 @@
       "description": "Live firewall log table (firewall4/nft; iptables-tagged lines still classify) with filters",
       "license": "Apache-2.0",
       "sourceRepo": "kiddin9/op-packages",
-      "sourceCommit": "e6bc0e82ced9432fd70c510beb7c9ea1a27129c3",
+      "sourceCommit": "22f4a09ea2d96d0f99a8d8d954a0deb30c210075",
       "sourcePath": "luci-app-fwlive",
       "latest": {
         "name": "luci-app-fwlive",
@@ -30,13 +30,13 @@
         ],
         "license": "Apache-2.0",
         "installedSize": 533068,
-        "fileSize": 141524,
-        "sha256": "9645cd6af637576c253d908421a0be8edbd7f9cf89b9f38ac934af4a3fe01a1d",
+        "fileSize": 141521,
+        "sha256": "f8170a1f7d57e754f72e8e5db58f73b670bfef0b503af182092c82c57a3ea55e",
         "sourceRepo": "kiddin9/op-packages",
-        "sourceCommit": "e6bc0e82ced9432fd70c510beb7c9ea1a27129c3",
+        "sourceCommit": "22f4a09ea2d96d0f99a8d8d954a0deb30c210075",
         "sourcePath": "luci-app-fwlive",
         "asset": "luci-app-fwlive-0.1.75-r111.apk",
-        "publishedAt": "2026-12-27T07:10:12.841Z"
+        "publishedAt": "2026-12-27T19:10:47.589Z"
       },
       "previous": null,
       "versions": [
@@ -57,13 +57,13 @@
           ],
           "license": "Apache-2.0",
           "installedSize": 533068,
-          "fileSize": 141524,
-          "sha256": "9645cd6af637576c253d908421a0be8edbd7f9cf89b9f38ac934af4a3fe01a1d",
+          "fileSize": 141521,
+          "sha256": "f8170a1f7d57e754f72e8e5db58f73b670bfef0b503af182092c82c57a3ea55e",
           "sourceRepo": "kiddin9/op-packages",
-          "sourceCommit": "e6bc0e82ced9432fd70c510beb7c9ea1a27129c3",
+          "sourceCommit": "22f4a09ea2d96d0f99a8d8d954a0deb30c210075",
           "sourcePath": "luci-app-fwlive",
           "asset": "luci-app-fwlive-0.1.75-r111.apk",
-          "publishedAt": "2026-12-27T07:10:12.841Z"
+          "publishedAt": "2026-12-27T19:10:47.589Z"
         }
       ]
     },
@@ -72,7 +72,7 @@
       "description": "luci-app-store is a ipk/apk store developed by LinkEase team",
       "license": "",
       "sourceRepo": "kiddin9/op-packages",
-      "sourceCommit": "e6bc0e82ced9432fd70c510beb7c9ea1a27129c3",
+      "sourceCommit": "22f4a09ea2d96d0f99a8d8d954a0deb30c210075",
       "sourcePath": "luci-app-store",
       "latest": {
         "name": "luci-app-store",
@@ -90,13 +90,13 @@
         ],
         "license": "",
         "installedSize": 364826,
-        "fileSize": 116409,
-        "sha256": "9df17fe9a99f27c8c5b8a584698074d5054ca2c81380d6e2dc54f4390054ff09",
+        "fileSize": 116407,
+        "sha256": "c41d80f9b71f080c88495733beea3bc51ffc849ba605d25c624a2411a3be5731",
         "sourceRepo": "kiddin9/op-packages",
-        "sourceCommit": "e6bc0e82ced9432fd70c510beb7c9ea1a27129c3",
+        "sourceCommit": "22f4a09ea2d96d0f99a8d8d954a0deb30c210075",
         "sourcePath": "luci-app-store",
         "asset": "luci-app-store-0.2.1-r1.apk",
-        "publishedAt": "2026-12-27T07:10:12.826Z"
+        "publishedAt": "2026-12-27T19:10:47.575Z"
       },
       "previous": null,
       "versions": [
@@ -116,13 +116,13 @@
           ],
           "license": "",
           "installedSize": 364826,
-          "fileSize": 116409,
-          "sha256": "9df17fe9a99f27c8c5b8a584698074d5054ca2c81380d6e2dc54f4390054ff09",
+          "fileSize": 116407,
+          "sha256": "c41d80f9b71f080c88495733beea3bc51ffc849ba605d25c624a2411a3be5731",
           "sourceRepo": "kiddin9/op-packages",
-          "sourceCommit": "e6bc0e82ced9432fd70c510beb7c9ea1a27129c3",
+          "sourceCommit": "22f4a09ea2d96d0f99a8d8d954a0deb30c210075",
           "sourcePath": "luci-app-store",
           "asset": "luci-app-store-0.2.1-r1.apk",
-          "publishedAt": "2026-12-27T07:10:12.826Z"
+          "publishedAt": "2026-12-27T19:10:47.575Z"
         }
       ]
     },
@@ -131,7 +131,7 @@
       "description": "Native OpenWrt / ImmortalWrt LuCI application for managing airport subscriptions, parsing proxy nodes, filtering, deduplicating, merging and generating client subscription configs. Sub-Store like experience, without Docker or external services.",
       "license": "",
       "sourceRepo": "kiddin9/op-packages",
-      "sourceCommit": "e6bc0e82ced9432fd70c510beb7c9ea1a27129c3",
+      "sourceCommit": "22f4a09ea2d96d0f99a8d8d954a0deb30c210075",
       "sourcePath": "luci-app-substore",
       "latest": {
         "name": "luci-app-substore",
@@ -146,13 +146,13 @@
         ],
         "license": "",
         "installedSize": 480128,
-        "fileSize": 150852,
-        "sha256": "ddc6e44c7ed1a2907ae9efe78879e64c924029184034e0042bfee34198567e12",
+        "fileSize": 150854,
+        "sha256": "84148f085de24fff98f23e9cc69b27a8f8da6348faca0f013d4e3e743d14903d",
         "sourceRepo": "kiddin9/op-packages",
-        "sourceCommit": "e6bc0e82ced9432fd70c510beb7c9ea1a27129c3",
+        "sourceCommit": "22f4a09ea2d96d0f99a8d8d954a0deb30c210075",
         "sourcePath": "luci-app-substore",
         "asset": "luci-app-substore-2.9.2-r28.apk",
-        "publishedAt": "2026-12-27T07:10:12.834Z"
+        "publishedAt": "2026-12-27T19:10:47.582Z"
       },
       "previous": null,
       "versions": [
@@ -169,13 +169,13 @@
           ],
           "license": "",
           "installedSize": 480128,
-          "fileSize": 150852,
-          "sha256": "ddc6e44c7ed1a2907ae9efe78879e64c924029184034e0042bfee34198567e12",
+          "fileSize": 150854,
+          "sha256": "84148f085de24fff98f23e9cc69b27a8f8da6348faca0f013d4e3e743d14903d",
           "sourceRepo": "kiddin9/op-packages",
-          "sourceCommit": "e6bc0e82ced9432fd70c510beb7c9ea1a27129c3",
+          "sourceCommit": "22f4a09ea2d96d0f99a8d8d954a0deb30c210075",
           "sourcePath": "luci-app-substore",
           "asset": "luci-app-substore-2.9.2-r28.apk",
-          "publishedAt": "2026-12-27T07:10:12.834Z"
+          "publishedAt": "2026-12-27T19:10:47.582Z"
         }
       ]
     },
@@ -184,7 +184,7 @@
       "description": "Task library",
       "license": "",
       "sourceRepo": "kiddin9/op-packages",
-      "sourceCommit": "e6bc0e82ced9432fd70c510beb7c9ea1a27129c3",
+      "sourceCommit": "22f4a09ea2d96d0f99a8d8d954a0deb30c210075",
       "sourcePath": "luci-lib-taskd",
       "latest": {
         "name": "luci-lib-taskd",
@@ -199,13 +199,13 @@
         ],
         "license": "",
         "installedSize": 18688,
-        "fileSize": 7492,
-        "sha256": "e6a121fe7eea563b790a5c6125b8586fcaff63b452fbe2007ab4a3a2784bd70d",
+        "fileSize": 7494,
+        "sha256": "0694167ecb560e54feb0c7fd82211adb77c068081d9cdd0cac9e88b4c6ee5ee6",
         "sourceRepo": "kiddin9/op-packages",
-        "sourceCommit": "e6bc0e82ced9432fd70c510beb7c9ea1a27129c3",
+        "sourceCommit": "22f4a09ea2d96d0f99a8d8d954a0deb30c210075",
         "sourcePath": "luci-lib-taskd",
         "asset": "luci-lib-taskd-1.0.26-r2.apk",
-        "publishedAt": "2026-12-27T07:10:12.819Z"
+        "publishedAt": "2026-12-27T19:10:47.569Z"
       },
       "previous": null,
       "versions": [
@@ -222,13 +222,13 @@
           ],
           "license": "",
           "installedSize": 18688,
-          "fileSize": 7492,
-          "sha256": "e6a121fe7eea563b790a5c6125b8586fcaff63b452fbe2007ab4a3a2784bd70d",
+          "fileSize": 7494,
+          "sha256": "0694167ecb560e54feb0c7fd82211adb77c068081d9cdd0cac9e88b4c6ee5ee6",
           "sourceRepo": "kiddin9/op-packages",
-          "sourceCommit": "e6bc0e82ced9432fd70c510beb7c9ea1a27129c3",
+          "sourceCommit": "22f4a09ea2d96d0f99a8d8d954a0deb30c210075",
           "sourcePath": "luci-lib-taskd",
           "asset": "luci-lib-taskd-1.0.26-r2.apk",
-          "publishedAt": "2026-12-27T07:10:12.819Z"
+          "publishedAt": "2026-12-27T19:10:47.569Z"
         }
       ]
     },
@@ -237,7 +237,7 @@
       "description": "Xterm.js library",
       "license": "MIT",
       "sourceRepo": "kiddin9/op-packages",
-      "sourceCommit": "e6bc0e82ced9432fd70c510beb7c9ea1a27129c3",
+      "sourceCommit": "22f4a09ea2d96d0f99a8d8d954a0deb30c210075",
       "sourcePath": "luci-lib-xterm",
       "latest": {
         "name": "luci-lib-xterm",
@@ -250,13 +250,13 @@
         ],
         "license": "MIT",
         "installedSize": 355191,
-        "fileSize": 79100,
-        "sha256": "f4d09b4c2a2665aeafcc58779dd29131e60290fe04a8d5b625abed7916ad0543",
+        "fileSize": 79098,
+        "sha256": "0051224ddbdd83c2ea198c2d7ea830318de3857e437cc915fc7327d06aa66163",
         "sourceRepo": "kiddin9/op-packages",
-        "sourceCommit": "e6bc0e82ced9432fd70c510beb7c9ea1a27129c3",
+        "sourceCommit": "22f4a09ea2d96d0f99a8d8d954a0deb30c210075",
         "sourcePath": "luci-lib-xterm",
         "asset": "luci-lib-xterm-4.18.0-r1.apk",
-        "publishedAt": "2026-12-27T07:10:12.797Z"
+        "publishedAt": "2026-12-27T19:10:47.476Z"
       },
       "previous": null,
       "versions": [
@@ -271,13 +271,13 @@
           ],
           "license": "MIT",
           "installedSize": 355191,
-          "fileSize": 79100,
-          "sha256": "f4d09b4c2a2665aeafcc58779dd29131e60290fe04a8d5b625abed7916ad0543",
+          "fileSize": 79098,
+          "sha256": "0051224ddbdd83c2ea198c2d7ea830318de3857e437cc915fc7327d06aa66163",
           "sourceRepo": "kiddin9/op-packages",
-          "sourceCommit": "e6bc0e82ced9432fd70c510beb7c9ea1a27129c3",
+          "sourceCommit": "22f4a09ea2d96d0f99a8d8d954a0deb30c210075",
           "sourcePath": "luci-lib-xterm",
           "asset": "luci-lib-xterm-4.18.0-r1.apk",
-          "publishedAt": "2026-12-27T07:10:12.797Z"
+          "publishedAt": "2026-12-27T19:10:47.476Z"
         }
       ]
     },
@@ -286,7 +286,7 @@
       "description": "Simple Task Manager based on procd",
       "license": "",
       "sourceRepo": "kiddin9/op-packages",
-      "sourceCommit": "e6bc0e82ced9432fd70c510beb7c9ea1a27129c3",
+      "sourceCommit": "22f4a09ea2d96d0f99a8d8d954a0deb30c210075",
       "sourcePath": "taskd",
       "latest": {
         "name": "taskd",
@@ -302,13 +302,13 @@
         ],
         "license": "",
         "installedSize": 4361,
-        "fileSize": 2334,
-        "sha256": "5ee4f7d2bd634684c790bbf446979a8afedf669058087eb13cd4e7715d35f8a8",
+        "fileSize": 2331,
+        "sha256": "b35fd397de37b46ac5d2b0a19a3cb40b8385adfe4489dc66df50c12df72e8d81",
         "sourceRepo": "kiddin9/op-packages",
-        "sourceCommit": "e6bc0e82ced9432fd70c510beb7c9ea1a27129c3",
+        "sourceCommit": "22f4a09ea2d96d0f99a8d8d954a0deb30c210075",
         "sourcePath": "taskd",
         "asset": "taskd-1.0.3-r1.apk",
-        "publishedAt": "2026-12-27T07:10:12.811Z"
+        "publishedAt": "2026-12-27T19:10:47.562Z"
       },
       "previous": null,
       "versions": [
@@ -326,13 +326,13 @@
           ],
           "license": "",
           "installedSize": 4361,
-          "fileSize": 2334,
-          "sha256": "5ee4f7d2bd634684c790bbf446979a8afedf669058087eb13cd4e7715d35f8a8",
+          "fileSize": 2331,
+          "sha256": "b35fd397de37b46ac5d2b0a19a3cb40b8385adfe4489dc66df50c12df72e8d81",
           "sourceRepo": "kiddin9/op-packages",
-          "sourceCommit": "e6bc0e82ced9432fd70c510beb7c9ea1a27129c3",
+          "sourceCommit": "22f4a09ea2d96d0f99a8d8d954a0deb30c210075",
           "sourcePath": "taskd",
           "asset": "taskd-1.0.3-r1.apk",
-          "publishedAt": "2026-12-27T07:10:12.811Z"
+          "publishedAt": "2026-12-27T19:10:47.562Z"
         }
       ]
     }
